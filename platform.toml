@@ -1,0 +1,13 @@
+[project]
+name = "pycodeloop"
+type = "cli"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/pycodeloop"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
