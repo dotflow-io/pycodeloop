@@ -1,0 +1,23 @@
+[project]
+name = "pycodeloop"
+type = "cli"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "dotflow-io/pycodeloop"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[deploy]
+
+[[deploy.targets]]
+name = "pypi"
+kind = "pypi"
+run_by = "github_actions"
+workflow = "python-publish-pypi.yml"
+package = "pycodeloop"
+stages = ["pypi", "testpypi"]

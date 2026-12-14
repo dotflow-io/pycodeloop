@@ -1,0 +1,13 @@
+name: Git-flow
+
+on:
+  pull_request:
+    branches: ["main", "master", "develop"]
+
+jobs:
+  gitflow:
+    name: gitflow
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actionplatform/ci-github/gitflow@v1
